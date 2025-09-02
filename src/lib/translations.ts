@@ -1,3 +1,4 @@
+
 export const translations = {
   en: {
     translation: {
@@ -140,7 +141,8 @@ export const translations = {
         },
       },
       footer: {
-        made_by: 'Made by Backpackers with love',
+        made_by:
+          'Made by Backpackers with love <span class="text-red-500 inline-block align-middle"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v2h2v2h2v2h2v2h2v-2h2v-2h2v-2h2V9h-2v2h-2v2h-2v2h-2v-2H8v-2H6V9H4zM6 7V5h2V3h2V1h2v2h2v2h2v2h-2V7h-2V5h-2v2H6zm10 0h2V5h-2v2zM8 5H6v2H4v2h2V7h2V5z"></path></svg></span>',
       },
     },
   },
@@ -272,7 +274,7 @@ export const translations = {
             beach: 'Vacances à la plage',
             city: 'City Break',
             adventure: 'Aventure/Trekking',
-            business: 'Voyage d\'affaires',
+            business: "Voyage d'affaires",
           },
           duration: 'Durée du voyage (jours)',
           duration_placeholder: 'ex: 7',
@@ -285,7 +287,8 @@ export const translations = {
         },
       },
       footer: {
-        made_by: 'Fait par des Routards avec amour',
+        made_by:
+          'Fait par des Routards avec amour <span class="text-red-500 inline-block align-middle"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v2h2v2h2v2h2v2h2v-2h2v-2h2v-2h2V9h-2v2h-2v2h-2v2h-2v-2H8v-2H6V9H4zM6 7V5h2V3h2V1h2v2h2v2h2v2h-2V7h-2V5h-2v2H6zm10 0h2V5h-2v2zM8 5H6v2H4v2h2V7h2V5z"></path></svg></span>',
       },
     },
   },
